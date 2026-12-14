@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1000" viewBox="0 0 1600 1000" font-family="DejaVu Sans, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#05070f"/>
+    </linearGradient>
+    <linearGradient id="box" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1c2233"/><stop offset="1" stop-color="#11151f"/>
+    </linearGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#042f1a"/><stop offset="1" stop-color="#021f12"/>
+    </linearGradient>
+    <filter id="sh" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="10" stdDeviation="18" flood-color="#000" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+
+  <!-- título -->
+  <text x="80" y="90" fill="#ffd34d" font-size="52" font-weight="bold">PepeTubo · la "caja negra"</text>
+  <text x="80" y="135" fill="#8fa3c0" font-size="27">El móvil solo es un tubo. El mensaje se lee aquí, en un aparato aparte.</text>
+
+  <!-- MÓVIL (el tubo) -->
+  <g filter="url(#sh)">
+    <rect x="120" y="300" width="230" height="430" rx="34" fill="url(#box)" stroke="#2f3c57" stroke-width="3"/>
+    <rect x="145" y="345" width="180" height="330" rx="10" fill="#0a1830" stroke="#1d2a44" stroke-width="2"/>
+    <circle cx="235" cy="705" r="14" fill="#1d2a44"/>
+    <text x="235" y="282" fill="#8fa3c0" font-size="24" text-anchor="middle">Tu móvil</text>
+    <text x="235" y="430" fill="#ff6b6b" font-size="20" text-anchor="middle" font-weight="bold">TUBO</text>
+    <text x="235" y="470" fill="#6b7a92" font-size="16" text-anchor="middle">sin clave</text>
+    <text x="235" y="520" fill="#3a4a66" font-size="13" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">41b3 e42b ff68</text>
+    <text x="235" y="542" fill="#3a4a66" font-size="13" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">c996 30d6 13ff</text>
+    <text x="235" y="564" fill="#3a4a66" font-size="13" text-anchor="middle" font-family="DejaVu Sans Mono, monospace">766a 1018 8c1f</text>
+    <text x="235" y="600" fill="#6b7a92" font-size="15" text-anchor="middle">solo ruido</text>
+  </g>
+
+  <!-- flecha tubo -> cajita -->
+  <g>
+    <line x1="360" y1="500" x2="560" y2="500" stroke="#ff6b6b" stroke-width="5" stroke-dasharray="14 10"/>
+    <polygon points="560,500 540,489 540,511" fill="#ff6b6b"/>
+    <text x="460" y="480" fill="#ff8f8f" font-size="18" text-anchor="middle">reenvía cifrado</text>
+  </g>
+
+  <!-- CAJA NEGRA (Raspberry Pi + pantalla) -->
+  <g filter="url(#sh)">
+    <rect x="580" y="300" width="560" height="400" rx="26" fill="url(#box)" stroke="#39465f" stroke-width="3"/>
+    <text x="860" y="282" fill="#9fe8c0" font-size="24" text-anchor="middle">La cajita (tú la montas)</text>
+
+    <!-- pantallita con mensaje descifrado -->
+    <rect x="620" y="345" width="300" height="200" rx="10" fill="url(#screen)" stroke="#0a5" stroke-width="2"/>
+    <text x="640" y="385" fill="#7CFFB0" font-size="17" font-family="DejaVu Sans Mono, monospace">mensaje #1:</text>
+    <text x="640" y="420" fill="#d6ffe6" font-size="18" font-family="DejaVu Sans Mono, monospace">Hola Francis,</text>
+    <text x="640" y="448" fill="#d6ffe6" font-size="18" font-family="DejaVu Sans Mono, monospace">esto solo se lee</text>
+    <text x="640" y="476" fill="#d6ffe6" font-size="18" font-family="DejaVu Sans Mono, monospace">en la cajita.</text>
+    <text x="640" y="520" fill="#4a9" font-size="14" font-family="DejaVu Sans Mono, monospace">█ descifrado aquí</text>
+
+    <!-- placa raspberry -->
+    <rect x="950" y="345" width="160" height="110" rx="8" fill="#123a28" stroke="#1f6b45" stroke-width="2"/>
+    <rect x="965" y="360" width="34" height="34" rx="4" fill="#0c2b1d"/>
+    <rect x="1008" y="362" width="40" height="18" rx="3" fill="#0c2b1d"/>
+    <rect x="1008" y="386" width="40" height="18" rx="3" fill="#0c2b1d"/>
+    <circle cx="1085" cy="375" r="7" fill="#0c2b1d"/>
+    <circle cx="1085" cy="400" r="7" fill="#0c2b1d"/>
+    <text x="1030" y="440" fill="#5fd39a" font-size="14" text-anchor="middle">Raspberry Pi</text>
+
+    <text x="950" y="500" fill="#9fb0c8" font-size="15">+ clave privada</text>
+    <text x="950" y="524" fill="#9fb0c8" font-size="15">  (nunca sale)</text>
+
+    <text x="860" y="600" fill="#ffd34d" font-size="19" text-anchor="middle" font-weight="bold">Lo barato: Raspberry Pi Zero 2 W + pantallita = ~35–50 €</text>
+    <text x="860" y="632" fill="#8fa3c0" font-size="16" text-anchor="middle">Pi recibe por el tubo y descifra. Nunca lees el mensaje en el móvil.</text>
+    <text x="860" y="662" fill="#8fa3c0" font-size="16" text-anchor="middle">Pantalla y teclado propios → el texto claro no vuelve al móvil.</text>
+  </g>
+
+  <!-- otros dispositivos -->
+  <g>
+    <text x="80" y="800" fill="#ffd34d" font-size="26" font-weight="bold">O cualquier aparato que NO sea tu móvil de siempre:</text>
+    <!-- reloj -->
+    <rect x="90" y="830" width="90" height="110" rx="20" fill="url(#box)" stroke="#39465f" stroke-width="3"/>
+    <rect x="105" y="852" width="60" height="66" rx="10" fill="#042f1a" stroke="#0a5" stroke-width="2"/>
+    <text x="135" y="975" fill="#8fa3c0" font-size="16" text-anchor="middle">reloj / wearable</text>
+    <!-- mini pc -->
+    <rect x="320" y="845" width="140" height="80" rx="8" fill="url(#box)" stroke="#39465f" stroke-width="3"/>
+    <rect x="335" y="860" width="110" height="50" rx="4" fill="#0a1830"/>
+    <text x="390" y="975" fill="#8fa3c0" font-size="16" text-anchor="middle">mini-PC / portátil aislado</text>
+    <!-- tablet vieja -->
+    <rect x="640" y="835" width="120" height="95" rx="10" fill="url(#box)" stroke="#39465f" stroke-width="3"/>
+    <rect x="655" y="850" width="90" height="65" rx="6" fill="#0a1830"/>
+    <text x="700" y="975" fill="#8fa3c0" font-size="16" text-anchor="middle">tablet vieja</text>
+
+    <text x="900" y="880" fill="#9fe8c0" font-size="20" font-weight="bold">La clave: sin tarjeta SIM</text>
+    <text x="900" y="910" fill="#9fb0c8" font-size="17">y sin tu nombre verificado,</text>
+    <text x="900" y="937" fill="#9fb0c8" font-size="17">más difícil de relacionar contigo.</text>
+  </g>
+</svg>

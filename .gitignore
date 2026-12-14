@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+device_key.b64
+recibidos/
+tubo_visto.bin
+visto.bin
+*.bin
+docs/frame_*.png
+docs/nar_*.mp3
+docs/clip_*.mp4
+docs/clips.txt
+
+qr_salida/
+qr_recibido/
